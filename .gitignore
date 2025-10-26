@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+env/
+venv/
+.env
+.DS_Store
+
+# Streamlit secrets (use the dashboard to set them)
+.streamlit/secrets.toml
+
+# Uploads / temp
+uploads/
